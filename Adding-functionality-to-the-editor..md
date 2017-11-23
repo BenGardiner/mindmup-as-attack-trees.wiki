@@ -46,7 +46,8 @@ In the file mapjs-compiled.js there is a list of hotkeys and their associated fu
 These also include AnotheropenAttachment, a new functionality experiment for this purpose. 
 
 at line ~2040 in mapjs-compiled.js there is the function declarations, which must match the string given exactly.
-        `this.move = function (source, deltaX, deltaY) {
+>
+        this.move = function (source, deltaX, deltaY) {
                 if (isInputEnabled) {
                         self.dispatchEvent('mapMoveRequested', deltaX, deltaY);
                         analytic('move', source);
@@ -72,11 +73,13 @@ at line ~2040 in mapjs-compiled.js there is the function declarations, which mus
         this.AnotheropenAttachment = function (source, nodeId) {
                 this.toggleCollapse(source);
                 this.openAttachment(source,nodeId);
-        };`
+        };
 In this case we have constructed AnotheropenAttachment to call the toggleCollapse method before opening the attachment payload. 
 If the logic required for the wanted functionality will likely fill an entire file. It is customary to dispatch an Event which will be subscribed to by a handler widget.
 
-"attachmentOpened" is subscribed to by the attachmentEditorwidget instance.         `mapModel.addEventListener('attachmentOpened', open);
+"attachmentOpened" is subscribed to by the attachmentEditorwidget instance.         
+>
+mapModel.addEventListener('attachmentOpened', open);
 
                 open = function (activeIdea, attachment) {
                         var contentType = attachment && attachment.contentType;
