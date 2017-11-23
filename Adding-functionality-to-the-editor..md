@@ -1,7 +1,7 @@
 The coding style for the editor is as follows:
 
-> In the file mapjs-compiled.js there is a list of hotkeys and their associated functions (line 4287)
-           `        var hotkeyEventHandlers = {
+In the file mapjs-compiled.js there is a list of hotkeys and their associated functions (line 4287)
+                   var hotkeyEventHandlers = {
                         'return': 'addSiblingIdea',
                         'shift+return': 'addSiblingIdeaBefore',
                         'del backspace': 'removeSubIdea',
@@ -41,7 +41,7 @@ The coding style for the editor is as follows:
                         'i' : 'editIcon',
                         'b' : 'AnotheropenAttachment'
                 },
-`
+
 These also include AnotheropenAttachment, a new functionality experiment for this purpose. 
 
 at line ~2040 in mapjs-compiled.js there is the function declarations, which must match the string given exactly.
