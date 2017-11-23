@@ -1,7 +1,7 @@
 The coding style for the editor is as follows:
 
 In the file mapjs-compiled.js there is a list of hotkeys and their associated functions (line 4287)
->                       var hotkeyEventHandlers = {
+                       var hotkeyEventHandlers = {
                         'return': 'addSiblingIdea',
                         'shift+return': 'addSiblingIdeaBefore',
                         'del backspace': 'removeSubIdea',
