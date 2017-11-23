@@ -74,12 +74,12 @@ at line ~2040 in mapjs-compiled.js there is the function declarations, which mus
                 this.toggleCollapse(source);
                 this.openAttachment(source,nodeId);
         };
-In this case we have constructed AnotheropenAttachment to call the toggleCollapse method before opening the attachment payload. 
+In this case we have constructed `AnotheropenAttachment` to call the `toggleCollapse` method before opening the attachment payload. 
 If the logic required for the wanted functionality will likely fill an entire file. It is customary to dispatch an Event which will be subscribed to by a handler widget.
 
 "attachmentOpened" is subscribed to by the attachmentEditorwidget instance.         
 >
-mapModel.addEventListener('attachmentOpened', open);
+    mapModel.addEventListener('attachmentOpened', open);
 
                 open = function (activeIdea, attachment) {
                         var contentType = attachment && attachment.contentType;
@@ -95,7 +95,6 @@ mapModel.addEventListener('attachmentOpened', open);
                                 switchToViewMode();
                         }
                 }
-`
-in the file attachment-editor-widget.js
+in the file `attachment-editor-widget.js`
 
 
