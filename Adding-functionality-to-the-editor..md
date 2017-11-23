@@ -1,46 +1,46 @@
 The coding style for the editor is as follows:
 
 In the file mapjs-compiled.js there is a list of hotkeys and their associated functions (line 4287)
-            var hotkeyEventHandlers = {
-                            'return': 'addSiblingIdea',
-                            'shift+return': 'addSiblingIdeaBefore',
-                            'del backspace': 'removeSubIdea',
-                            'tab insert': 'addSubIdea',
-                            'left': 'selectNodeLeft',
-                            'up': 'selectNodeUp',
-                            'right': 'selectNodeRight',
-                            'shift+right': 'activateNodeRight',
-                            'shift+left': 'activateNodeLeft',
-                            'meta+right ctrl+right meta+left ctrl+left': 'flip',
-                            'shift+up': 'activateNodeUp',
-                            'shift+down': 'activateNodeDown',
-                            'down': 'selectNodeDown',
-                        'space f2': 'editNode',
-                        'f': 'toggleCollapse',
-                        'c meta+x ctrl+x': 'cut',
-                        'p meta+v ctrl+v': 'paste',
-                        'y meta+c ctrl+c': 'copy',
-                        'u meta+z ctrl+z': 'undo',
-                        'shift+tab': 'insertIntermediate',
-                        'Esc 0 meta+0 ctrl+0': 'resetView',
-                        'r meta+shift+z ctrl+shift+z meta+y ctrl+y': 'redo',
-                        'meta+plus ctrl+plus z': 'scaleUp',
-                        'meta+minus ctrl+minus shift+z': 'scaleDown',
-                        'meta+up ctrl+up': 'moveUp',
-                        'meta+down ctrl+down': 'moveDown',
-                        'ctrl+shift+v meta+shift+v': 'pasteStyle',
-                        'Esc': 'cancelCurrentAction'
-                },
-                charEventHandlers = {
-                        '[' : 'activateChildren',
-                        '{'     : 'activateNodeAndChildren',
-                        '='     : 'activateSiblingNodes',
-                        '.'     : 'activateSelectedNode',
-                        '/' : 'toggleCollapse',
-                        'a' : 'openAttachment',
-                        'i' : 'editIcon',
-                        'b' : 'AnotheropenAttachment'
-                },
+           ` var hotkeyEventHandlers = {`
+                        `'return': 'addSiblingIdea',`
+                        `'shift+return': 'addSiblingIdeaBefore',`
+                        `'del backspace': 'removeSubIdea',`
+                        `'tab insert': 'addSubIdea',`
+                        `'left': 'selectNodeLeft',`
+                        `'up': 'selectNodeUp',`
+                        `'right': 'selectNodeRight',`
+                        `'shift+right': 'activateNodeRight',`
+                        `'shift+left': 'activateNodeLeft',`
+                        `'meta+right ctrl+right meta+left ctrl+left': 'flip',`
+                        `'shift+up': 'activateNodeUp',`
+                        `'shift+down': 'activateNodeDown',`
+                        `'down': 'selectNodeDown',`
+                        `'space f2': 'editNode',`
+                        `'f': 'toggleCollapse',`
+                        `'c meta+x ctrl+x': 'cut',`
+                        `'p meta+v ctrl+v': 'paste',`
+                        `'y meta+c ctrl+c': 'copy',`
+                        `'u meta+z ctrl+z': 'undo',`
+                        `'shift+tab': 'insertIntermediate',`
+                        `'Esc 0 meta+0 ctrl+0': 'resetView',`
+                        `'r meta+shift+z ctrl+shift+z meta+y ctrl+y': 'redo',`
+                        `'meta+plus ctrl+plus z': 'scaleUp',`
+                        `'meta+minus ctrl+minus shift+z': 'scaleDown',`
+                        `'meta+up ctrl+up': 'moveUp',`
+                        `'meta+down ctrl+down': 'moveDown',`
+                        `'ctrl+shift+v meta+shift+v': 'pasteStyle',`
+                        `'Esc': 'cancelCurrentAction'`
+                `},`
+                `charEventHandlers = {`
+                        `'[' : 'activateChildren',`
+                        `'{'     : 'activateNodeAndChildren',`
+                        `'='     : 'activateSiblingNodes',`
+                        `'.'     : 'activateSelectedNode',`
+                        `'/' : 'toggleCollapse',`
+                        `'a' : 'openAttachment',`
+                        `'i' : 'editIcon',`
+                        `'b' : 'AnotheropenAttachment'`
+                `},`
 These also include AnotheropenAttachment, a new functionality experiment for this purpose. 
 
 at line ~2040 in mapjs-compiled.js there is the function declarations, which must match the string given exactly.
